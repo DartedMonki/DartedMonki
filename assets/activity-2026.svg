@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 248" width="864" height="248" font-family="Arial, sans-serif">
+  <title>3,116 GitHub contributions from January 1 to December 20, 2026</title>
+  <rect width="864" height="248" fill="#101418"/>
+  <text x="24" y="35" fill="#f6f7f5" font-size="23">3,116 contributions</text>
+  <text x="840" y="35" text-anchor="end" fill="#d0d6d8" font-size="21">Jan 1 – Dec 20, 2026</text>
+  <g text-anchor="middle" font-size="19" fill="#d0d6d8">
+    <g transform="translate(58,0)">
+      <rect x="-22" y="189" width="44" height="14" fill="#9faeb4"/>
+      <text y="181">66</text>
+      <text y="231">Jan</text>
+    </g>
+    <g transform="translate(126,0)">
+      <rect x="-22" y="193" width="44" height="10" fill="#9faeb4"/>
+      <text y="185">48</text>
+      <text y="231">Feb</text>
+    </g>
+    <g transform="translate(194,0)">
+      <rect x="-22" y="167" width="44" height="36" fill="#9faeb4"/>
+      <text y="159">171</text>
+      <text y="231">Mar</text>
+    </g>
+    <g transform="translate(262,0)">
+      <rect x="-22" y="159" width="44" height="44" fill="#9faeb4"/>
+      <text y="151">205</text>
+      <text y="231">Apr</text>
+    </g>
+    <g transform="translate(330,0)">
+      <rect x="-22" y="140" width="44" height="63" fill="#9faeb4"/>
+      <text y="132">296</text>
+      <text y="231">May</text>
+    </g>
+    <g transform="translate(398,0)">
+      <rect x="-22" y="148" width="44" height="55" fill="#9faeb4"/>
+      <text y="140">256</text>
+      <text y="231">Jun</text>
+    </g>
+    <g transform="translate(466,0)">
+      <rect x="-22" y="130" width="44" height="73" fill="#9faeb4"/>
+      <text y="122">343</text>
+      <text y="231">Jul</text>
+    </g>
+    <g transform="translate(534,0)">
+      <rect x="-22" y="123" width="44" height="80" fill="#9faeb4"/>
+      <text y="115">375</text>
+      <text y="231">Aug</text>
+    </g>
+    <g transform="translate(602,0)">
+      <rect x="-22" y="148" width="44" height="55" fill="#9faeb4"/>
+      <text y="140">259</text>
+      <text y="231">Sep</text>
+    </g>
+    <g transform="translate(670,0)">
+      <rect x="-22" y="144" width="44" height="59" fill="#9faeb4"/>
+      <text y="136">277</text>
+      <text y="231">Oct</text>
+    </g>
+    <g transform="translate(738,0)">
+      <rect x="-22" y="83" width="44" height="120" fill="#ff935f"/>
+      <text y="75">563</text>
+      <text y="231">Nov</text>
+    </g>
+    <g transform="translate(806,0)">
+      <rect x="-22" y="148" width="44" height="55" fill="#9faeb4"/>
+      <text y="140">257</text>
+      <text y="231">Dec</text>
+    </g>
+  </g>
+</svg>

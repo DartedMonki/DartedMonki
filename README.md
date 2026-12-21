@@ -1,81 +1,43 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"> Hello World! I'm DartedMonki
+[![Afriyadi Y. R. — Software Engineer](assets/terrain.svg)](https://www.dartedmonki.com/)
 
-> Full-stack developer with 5+ years of experience specializing in web and mobile applications.
+I'm **Dani**, a software engineer based in Indonesia. I build the web portals and mobile apps merchants use to join **ShopeePay**, accept payments and track settlements.
 
-## 🌐 Connect with Me
-[![Website](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://www.dartedmonki.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/daniafriyadi)
+<a href="https://www.dartedmonki.com/"><img src="assets/icons/globe.svg" width="17" height="17" align="middle" alt=""> Portfolio</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/daniafriyadi/"><img src="assets/icons/contact-round.svg" width="17" height="17" align="middle" alt=""> LinkedIn</a> &nbsp;&nbsp; <a href="https://www.hackerrank.com/certificates/9e567ad4af89"><img src="assets/icons/badge-check.svg" width="17" height="17" align="middle" alt=""> React certificate</a>
 
-## 👨‍💻 About Me
-- 🏢 Currently working at **Monee** on ShopeePay team
-- 🌟 Previously at **Segari** (Series B startup) on warehouse management systems and **ZebraX Technology** where I improved code quality and UI
-- 🔍 Experience with various APIs including Google Maps, Firebase, and payment gateways
-- 💻 Passionate about building scalable applications and solving technical challenges
-- 📱 Cross-platform developer with expertise in both web and mobile development
+## <img src="assets/icons/briefcase-business.svg" width="21" height="21" align="middle" alt=""> Experience
 
-## 🛠 Tech Stack
+**Monee · ShopeePay** &nbsp; Sep 2025 – Present<br>I used Qiankun to split React portals into micro frontends that teams can release independently. I build React Native plugins for Android and iOS and improved how we build and deploy **11 merchant apps**. My work on app integration and shared code earned the **2026 Outstanding Quality Individual Award**.
 
-### Frontend Development
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
+**Segari** &nbsp; Jul 2022 – Aug 2025<br>I built stock tracking and transfer tools for warehouse teams using Flutter, React and Spring. I used Redis to prevent duplicate records when requests arrived at the same time.
 
-### Mobile Development
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat&logo=dart&logoColor=white)
+**ZebraX Technology** &nbsp; May 2021 – Jun 2022<br>I raised unit test coverage for the identity management UI from **0% to 80%** and built a bilingual e-bike booking flow with Google Maps and Midtrans.
 
-### Backend Development
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=flat&logo=spring&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+## <img src="assets/icons/folder-git-2.svg" width="21" height="21" align="middle" alt=""> Selected projects
 
-### Database & Caching
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white)
+- **[CSLatih](https://www.dartedmonki.com/#project-cslatih)** · Agents at HealthyGo and Bekelin practice customer conversations and get feedback after each session.
+- **[Asianet](https://www.dartedmonki.com/#project-asianet-smart-wfm)** · Dispatchers schedule installations on the web. Technicians get work orders and file reports in a Flutter app.
+- **[Wingbox](https://wingbox.id/)** · International shipping quotes, bookings and tracking with Next.js and Go.
+- **[Alto LMS](https://www.gepmedia.id/)** · Timed exams, automatic grading and QR attendance for schools.
+- **Infra Fiber Teknologi (IFT)** · An event-driven telecom platform for provisioning, billing and payments, deployed on Alibaba Cloud with Kubernetes and Argo CD.
 
-### DevOps & CI/CD
-![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white)
+## <img src="assets/icons/layers.svg" width="21" height="21" align="middle" alt=""> Tech stack
 
-### Styling & UI Frameworks
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![Material UI](https://img.shields.io/badge/-Material%20UI-0081CB?style=flat&logo=material-ui&logoColor=white)
+| Engineering | Technologies |
+| :--- | :--- |
+| <img src="assets/icons/panels-top-left.svg" width="17" align="middle" alt=""> **Web** | TypeScript, JavaScript, React, Next.js, Vue.js, Qiankun, jQuery, HTML, CSS, Tailwind CSS, Bootstrap, Material UI |
+| <img src="assets/icons/smartphone.svg" width="17" align="middle" alt=""> **Mobile** | React Native, Flutter, Dart |
+| <img src="assets/icons/server.svg" width="17" align="middle" alt=""> **Backend** | Go (Fiber, Gin), Java (Spring), Python (Django), Laravel, gRPC |
+| <img src="assets/icons/database.svg" width="17" align="middle" alt=""> **Data** | PostgreSQL, MariaDB, Redis, Prisma, Kafka |
+| <img src="assets/icons/network.svg" width="17" align="middle" alt=""> **Services** | Keycloak, Apache APISIX, Firebase, Claude API, Google Maps, Midtrans |
+| <img src="assets/icons/cloud.svg" width="17" align="middle" alt=""> **Cloud** | Alibaba Cloud (ACK, RDS, Tair, OSS), AWS, Vercel, Docker, Kubernetes, OpenTofu, Helm, Argo CD, Jenkins |
+| <img src="assets/icons/gamepad-2.svg" width="17" align="middle" alt=""> **Games** | Unity, C# |
 
-### Game Development
-![Unity](https://img.shields.io/badge/-Unity-000000?style=flat&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white)
-
-## 📊 GitHub Stats
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=DartedMonki&theme=radical&count_private=true" alt="GitHub Streak Stats" />
-</div>
-
-## 📈 Activity Graph
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=DartedMonki&theme=react-dark&include_all_commits=true&count_private=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-## 💭 Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-<div align="center">
-  
-  **Thanks for visiting my profile!** 😊
-  
-  <img src="https://komarev.com/ghpvc/?username=DartedMonki&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</div>
+## <img src="assets/icons/activity.svg" width="21" height="21" align="middle" alt=""> GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/DartedMonki/DartedMonki/blob/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/DartedMonki/DartedMonki/blob/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://github.com/DartedMonki/DartedMonki/blob/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/DartedMonki/DartedMonki/main/assets/activity-2026.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DartedMonki/DartedMonki/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/DartedMonki/DartedMonki/output/github-contribution-grid-snake.svg" width="100%" alt="DartedMonki’s GitHub contributions">
 </picture>
+
+[View contribution history on GitHub](https://github.com/DartedMonki#js-contribution-activity-description)
