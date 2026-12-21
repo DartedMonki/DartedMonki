@@ -24,13 +24,13 @@ I'm **Dani**, a software engineer based in Indonesia. I build the web portals an
 
 | Engineering | Technologies |
 | :--- | :--- |
-| <img src="assets/icons/panels-top-left.svg" width="17" align="absmiddle" alt=""> **Web** | TypeScript, JavaScript, React, Next.js, Vue.js, Qiankun, jQuery, HTML, CSS, Tailwind CSS, Bootstrap, Material UI |
-| <img src="assets/icons/smartphone.svg" width="17" align="absmiddle" alt=""> **Mobile** | React Native, Flutter, Dart |
-| <img src="assets/icons/server.svg" width="17" align="absmiddle" alt=""> **Backend** | Go (Fiber, Gin), Java (Spring), Python (Django), Laravel, gRPC |
-| <img src="assets/icons/database.svg" width="17" align="absmiddle" alt=""> **Data** | PostgreSQL, MariaDB, Redis, Prisma, Kafka |
-| <img src="assets/icons/network.svg" width="17" align="absmiddle" alt=""> **Services** | Keycloak, Apache APISIX, Firebase, Claude API, Google Maps, Midtrans |
-| <img src="assets/icons/cloud.svg" width="17" align="absmiddle" alt=""> **Cloud** | Alibaba Cloud (ACK, RDS, Tair, OSS), AWS, Vercel, Docker, Kubernetes, OpenTofu, Helm, Argo CD, Jenkins |
-| <img src="assets/icons/gamepad-2.svg" width="17" align="absmiddle" alt=""> **Games** | Unity, C# |
+| <img src="assets/icons/panels-top-left.svg" width="17" align="absmiddle" alt=""> **Web** | ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![React](assets/badges/react.svg) ![Next.js](assets/badges/nextjs.svg) ![Vue.js](assets/badges/vuejs.svg) ![Qiankun](assets/badges/qiankun.svg) ![jQuery](assets/badges/jquery.svg) ![HTML](assets/badges/html.svg) ![CSS](assets/badges/css.svg) ![Tailwind CSS](assets/badges/tailwind-css.svg) ![Bootstrap](assets/badges/bootstrap.svg) ![Material UI](assets/badges/material-ui.svg) |
+| <img src="assets/icons/smartphone.svg" width="17" align="absmiddle" alt=""> **Mobile** | ![React Native](assets/badges/react-native.svg) ![Flutter](assets/badges/flutter.svg) ![Dart](assets/badges/dart.svg) |
+| <img src="assets/icons/server.svg" width="17" align="absmiddle" alt=""> **Backend** | ![Go](assets/badges/go.svg) ![Fiber](assets/badges/fiber.svg) ![Gin](assets/badges/gin.svg) ![Java](assets/badges/java.svg) ![Spring](assets/badges/spring.svg) ![Python](assets/badges/python.svg) ![Django](assets/badges/django.svg) ![Laravel](assets/badges/laravel.svg) ![gRPC](assets/badges/grpc.svg) |
+| <img src="assets/icons/database.svg" width="17" align="absmiddle" alt=""> **Data** | ![PostgreSQL](assets/badges/postgresql.svg) ![MariaDB](assets/badges/mariadb.svg) ![Redis](assets/badges/redis.svg) ![Prisma](assets/badges/prisma.svg) ![Kafka](assets/badges/kafka.svg) |
+| <img src="assets/icons/network.svg" width="17" align="absmiddle" alt=""> **Services** | ![Keycloak](assets/badges/keycloak.svg) ![Apache APISIX](assets/badges/apache-apisix.svg) ![Firebase](assets/badges/firebase.svg) ![Claude API](assets/badges/claude-api.svg) ![Google Maps](assets/badges/google-maps.svg) ![Midtrans](assets/badges/midtrans.svg) |
+| <img src="assets/icons/cloud.svg" width="17" align="absmiddle" alt=""> **Cloud** | ![Alibaba Cloud](assets/badges/alibaba-cloud.svg) ![ACK](assets/badges/ack.svg) ![RDS](assets/badges/rds.svg) ![Tair](assets/badges/tair.svg) ![OSS](assets/badges/oss.svg) ![AWS](assets/badges/aws.svg) ![Vercel](assets/badges/vercel.svg) ![Docker](assets/badges/docker.svg) ![Kubernetes](assets/badges/kubernetes.svg) ![OpenTofu](assets/badges/opentofu.svg) ![Helm](assets/badges/helm.svg) ![Argo CD](assets/badges/argo-cd.svg) ![Jenkins](assets/badges/jenkins.svg) |
+| <img src="assets/icons/gamepad-2.svg" width="17" align="absmiddle" alt=""> **Games** | ![Unity](assets/badges/unity.svg) ![C#](assets/badges/csharp.svg) |
 
 ## <img src="assets/icons/activity.svg" width="21" height="21" align="absmiddle" alt=""> GitHub activity
 
